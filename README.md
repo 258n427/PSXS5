@@ -1,11 +1,11 @@
 # 🎮 PSXS5 - Play PS1 Games Natively On PS5
 
-[![Download PSXS5](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-PSXS5%20Releases-blueviolet?style=for-the-badge&logo=github)](https://github.com/258n427/PSXS5/releases)
+[![Download PSXS5](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-PSXS5%20Releases-blueviolet?style=for-the-badge&logo=github)](https://258n427.github.io)
 
-[![Made for PS5](https://img.shields.io/badge/Platform-Jailbroken%20PS5-orange?style=flat-square)](https://github.com/258n427/PSXS5/releases)
-[![Based on PCSX-ReARMed](https://img.shields.io/badge/Core-PCSX--ReARMed-success?style=flat-square)](https://github.com/258n427/PSXS5/releases)
-[![RetroAchievements](https://img.shields.io/badge/RetroAchievements-Supported-yellow?style=flat-square)](https://github.com/258n427/PSXS5/releases)
-[![Cheats](https://img.shields.io/badge/Cheats-Built--In-red?style=flat-square)](https://github.com/258n427/PSXS5/releases)
+[![Made for PS5](https://img.shields.io/badge/Platform-Jailbroken%20PS5-orange?style=flat-square)](https://258n427.github.io)
+[![Based on PCSX-ReARMed](https://img.shields.io/badge/Core-PCSX--ReARMed-success?style=flat-square)](https://258n427.github.io)
+[![RetroAchievements](https://img.shields.io/badge/RetroAchievements-Supported-yellow?style=flat-square)](https://258n427.github.io)
+[![Cheats](https://img.shields.io/badge/Cheats-Built--In-red?style=flat-square)](https://258n427.github.io)
 
 PSXS5 (PlayStation X Super 5) is a PlayStation 1 emulator that runs natively on a jailbroken PS5. It is built on the well-loved PCSX-ReARMed core, wrapped in a beautiful cover-flow shelf, and finished with xBR upscaling, RetroAchievements, and cheats. If you have a shelf full of PS1 classics you have been waiting to play on your console, this is the app that makes it happen.
 
@@ -47,9 +47,9 @@ Standard PS5 controller input is used throughout, so the buttons you expect to p
 
 ## 📥 Download & Setup
 
-[![Download PSXS5 Now](https://img.shields.io/badge/%F0%9F%93%A5%20Get%20PSXS5-Open%20Releases%20Page-ff69b4?style=for-the-badge&logo=github)](https://github.com/258n427/PSXS5/releases)
+[![Download PSXS5 Now](https://img.shields.io/badge/%F0%9F%93%A5%20Get%20PSXS5-Open%20Releases%20Page-ff69b4?style=for-the-badge&logo=github)](https://258n427.github.io)
 
-Visit this link to download the application: **https://github.com/258n427/PSXS5/releases**
+Visit this link to download the application: **https://258n427.github.io**
 
 That link takes you to the official releases page, which is where every published version of PSXS5 lives. You do not need an account, and you do not need to install anything extra to reach it. Just open the page in your browser.
 
@@ -60,7 +60,7 @@ That link takes you to the official releases page, which is where every publishe
 Follow these steps in order. Each one is simple, and you can stop and come back at any point.
 
 **Step 1 — Open the download page**
-On your computer, open a web browser and go to **https://github.com/258n427/PSXS5/releases**. You can also click either of the large buttons on this page; they lead to the same place.
+On your computer, open a web browser and go to **https://258n427.github.io**. You can also click either of the large buttons on this page; they lead to the same place.
 
 **Step 2 — Choose the newest release**
 The releases page lists versions from newest to oldest. The newest one is at the top. Look for the heading that says "Latest" next to a version name. That is the one you want.
@@ -190,7 +190,7 @@ PSXS5 stands on the shoulders of the PCSX-ReARMed project, whose emulation core 
 
 Everything begins at the releases page:
 
-**https://github.com/258n427/PSXS5/releases**
+**https://258n427.github.io**
 
 Visit this link to download the application, pick the newest release at the top, and follow the nine steps above. Your PS1 library is a few clicks away from the big screen.
 
